@@ -1,0 +1,13 @@
+{
+  "name": "crafttools",
+  "version": "1.0.0",
+  "main": "Catalog.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^30.4.2" 
+  }
+}
+
